@@ -1,0 +1,20 @@
+{
+  "name": "ableaccounting",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "chart.js": "^4.5.1",
+    "jspdf": "^4.2.1"
+  }
+}
